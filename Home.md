@@ -1,4 +1,5 @@
 0.1 Introduction
+
 0.1.1 Aim
 To create an online portal to facilitate the process of mess registration and Management
 in IIITG hostels. The project aims to reduce the workload on the hostel authorities by
